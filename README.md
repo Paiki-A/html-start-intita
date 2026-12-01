@@ -4,7 +4,7 @@
 
 **Студентка:** Лукова Аріна
 
-**GitHub Pages:** https://paiki-a.github.io/html-start/
+**GitHub Pages:** [https://github.com/Paiki-A/html-start-intita]
 
 ## Файли
 
